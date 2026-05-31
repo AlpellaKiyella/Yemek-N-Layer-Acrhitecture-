@@ -20,16 +20,16 @@ namespace Foody.DataAccessLayer.Context
             optionsBuilder.UseSqlServer("Server = MSI\\SQLEXPRESS; initial catalog=FoodyDb; integrated security=true; TrustServerCertificate=True;");
         }
 //  4) public DbSet<EntityName> TableName { get; set; } yapisi, projemizdeki siniflarin(class) veritabaninda birer tabloya karsilik gelmesini saglar.
-        public DbSet<About> Abouts { get; set; }
-        public DbSet<Adress> Adresses { get; set; }
-        public DbSet<Category> Categories { get; set; }
-        public DbSet<Feature> Features { get; set; }
-        public DbSet<Product> Products { get; set; }
-        public DbSet<Review> Reviews { get; set; }
-        public DbSet<Slider> Sliders { get; set; }
-        public DbSet<SocialMedia> SocialMedias { get; set; }
-        public DbSet<AboutItem> AboutItems { get; set; }
-        public DbSet<FeatureItem> FeatureItems { get; set; }
+            public DbSet<About> Abouts { get; set; }
+            public DbSet<Adress> Adresses { get; set; }
+            public DbSet<Category> Categories { get; set; }
+            public DbSet<Feature> Features { get; set; }
+            public DbSet<Product> Products { get; set; }
+            public DbSet<Review> Reviews { get; set; }
+            public DbSet<Slider> Sliders { get; set; }
+            public DbSet<SocialMedia> SocialMedias { get; set; }
+            public DbSet<AboutItem> AboutItems { get; set; }
+            public DbSet<FeatureItem> FeatureItems { get; set; }
 
 //  Kisaca bu kod:
 //  1) C# kodlari ile SQL Server'i birlestirir (arasinda kopru kurar)

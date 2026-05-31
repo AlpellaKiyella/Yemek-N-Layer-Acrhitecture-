@@ -9,7 +9,7 @@ namespace Foody.DataAccessLayer.Abstract
     //buradaki T harfi aslinda yer tutucu. bu kodun sadece classlar tarafindan kullanilabilecegini soyluyor.
     public interface IGenericDal<T> where T: class
     {
-      //bu kodlari da her (product, category gibi) class icin girdaha yazmayalim diye yazdik.
+      //bu kodlari da her (product, category gibi) class icin birdaha yazmayalim diye yazdik.
         void Insert(T entity);
         void Update(T entity);
         void Delete(int id);
